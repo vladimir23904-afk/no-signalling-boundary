@@ -1,0 +1,11 @@
+coupling check 1.2497531018468559e-05
+L=1: null p-values in fifths [89 71 74 80 86]
+   injected scale-free z amplitude 0.05: median p = 0.4213
+   injected scale-free z amplitude 0.1: median p = 0.3400
+   injected scale-free z amplitude 0.2: median p = 0.0420
+   injected scale-free z amplitude 0.4: median p = 0.0007
+L=2: null p-values in fifths [101  80  84  62  73]
+   injected scale-free 2zz-xx-yy amplitude 0.05: median p = 0.3603
+   injected scale-free 2zz-xx-yy amplitude 0.1: median p = 0.2193
+   injected scale-free 2zz-xx-yy amplitude 0.2: median p = 0.0497
+   injected scale-free 2zz-xx-yy amplitude 0.4: median p = 0.0000

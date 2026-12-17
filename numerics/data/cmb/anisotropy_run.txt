@@ -1,0 +1,19 @@
+   COM_Mask_CMB-common-Mask-Int_2048_R3.00.fits ['TMASK'] 2048 NEST -> TMASK
+f_sky = 0.702, f_sky,eff = 0.721, min W = -0.0021
+   COM_CMB_IQU-commander_2048_R3.00_full.fits ['I_STOKES', 'Q_STOKES', 'U_STOKES', 'TMASK', 'PMASK', 'I_STOKES_INP', 'Q_STOKES_INP', 'U_STOKES_INP'] 2048 NEST -> I_STOKES_INP
+   monopole, dipole removed (muK): [ 1.73  3.64 -1.09 -1.4 ]
+   COM_CMB_IQU-smica_2048_R3.00_full.fits ['I_STOKES', 'Q_STOKES', 'U_STOKES', 'TMASK', 'PMASK', 'I_STOKES_INP', 'Q_STOKES_INP', 'U_STOKES_INP', 'TMASKINP', 'PMASKINP'] 2048 NEST -> I_STOKES_INP
+   monopole, dipole removed (muK): [ 0.96  4.78 -3.14 -1.29]
+power / LCDM, l = 2..10: {'commander': array([0.13, 0.42, 0.67, 1.07, 0.58, 0.81, 0.76, 1.17, 0.59]), 'smica': array([0.13, 0.41, 0.68, 1.07, 0.61, 0.81, 0.76, 1.17, 0.6 ])}  mean l=2-64: {'commander': np.float64(0.945), 'smica': np.float64(0.943)}
+L=1 PRIMARY l=2-64             commander S =  14.93 for 9 amplitudes, p = 0.1108   single templates: f1: 0.010  f2: 0.058  f3: 0.009   (cond 2e+02)
+L=1 PRIMARY l=2-64             smica     S =  15.44 for 9 amplitudes, p = 0.0968   single templates: f1: 0.009  f2: 0.050  f3: 0.008   (cond 2e+02)
+L=1 l=2-20                     commander S =  12.17 for 9 amplitudes, p = 0.2167   single templates: f1: 0.081  f2: 0.128  f3: 0.084   (cond 4e+03)
+L=1 l=2-20                     smica     S =  12.37 for 9 amplitudes, p = 0.2077   single templates: f1: 0.073  f2: 0.120  f3: 0.076   (cond 4e+03)
+L=1 l=2-64, power-normalised   commander S =  17.20 for 9 amplitudes, p = 0.0467   single templates: f1: 0.005  f2: 0.015  f3: 0.007   (cond 2e+02)
+L=1 l=2-64, power-normalised   smica     S =  17.80 for 9 amplitudes, p = 0.0393   single templates: f1: 0.004  f2: 0.012  f3: 0.006   (cond 2e+02)
+L=2 PRIMARY l=2-64             commander S =   6.36 for 15 amplitudes, p = 0.9708   single templates: f1: 0.991  f2: 0.750  f3: 0.998   (cond 7e+01)
+L=2 PRIMARY l=2-64             smica     S =   6.31 for 15 amplitudes, p = 0.9728   single templates: f1: 0.991  f2: 0.754  f3: 0.998   (cond 7e+01)
+L=2 l=2-20                     commander S =  16.73 for 15 amplitudes, p = 0.3282   single templates: f1: 0.586  f2: 0.692  f3: 0.477   (cond 3e+02)
+L=2 l=2-20                     smica     S =  16.98 for 15 amplitudes, p = 0.3147   single templates: f1: 0.583  f2: 0.691  f3: 0.485   (cond 3e+02)
+L=2 l=2-64, power-normalised   commander S =  12.32 for 15 amplitudes, p = 0.6410   single templates: f1: 0.984  f2: 0.470  f3: 0.989   (cond 8e+01)
+L=2 l=2-64, power-normalised   smica     S =  12.36 for 15 amplitudes, p = 0.6388   single templates: f1: 0.985  f2: 0.479  f3: 0.987   (cond 8e+01)

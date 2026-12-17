@@ -1,0 +1,18 @@
+LCDM step 0: chi2 = 1003.12  shift/step = [-0.03 -0.03 -0.15 -0.13 -0.15 -0.05]
+LCDM step 1: chi2 = 1003.12  shift/step = [ 0.   -0.    0.    0.03  0.03  0.  ]
+LCDM step 2: chi2 = 1003.12  shift/step = [ 0. -0.  0.  0.  0.  0.]
+LCDM best fit: {'ombh2': np.float64(0.02236), 'omch2': np.float64(0.12016), '100theta': np.float64(1.04086), 'tau': np.float64(0.0539), 'logA': np.float64(3.0438), 'ns': np.float64(0.96473), 'Acal': np.float64(1.00059)} chi2 = 1003.12  H0 = 67.25
+   plik_lite 584.2 / 613, low TT 23.46, low EE 396.11
+ERROR:planck_2018_highl_plik.TTTEEE_lite_native:VersionCheckError: Installed version (0.0) older than minimum required one (1).
+ERROR:planck_2018_highl_plik.TTTEEE_lite_native:The data for this likelihood is not up to date. To install it, run `cobaya-install planck_2018_highl_plik.TTTEEE_lite_native --upgrade`
+   Cobaya cross-check failed: ComponentNotInstalledError('The data for this likelihood is not up to date. To install it, run `cobaya-install planck_2018_highl_plik.TTTEEE_lite_native --upgrade`')
+   simulated low-l power / LCDM, mean at l = 2, 5, 10, 29: [1.013 1.018 1.031 1.019] (should be near 1)
+PRIMARY A (Colin-Valentini): chi2(LCDM) = 1003.12, best 0.0001, 0.001, delta chi2 = 1.26, p = 0.4708 (4000 sims; null median 1.16, 95% 5.45)   [799 s]
+PRIMARY B (jump): chi2(LCDM) = 1003.12, best 398, 0.85, delta chi2 = 3.61, p = 0.1590 (4000 sims; null median 1.11, 95% 6.00)   [1969 s]
+direct CAMB, LCDM: chi2 = 1003.12 (finer l sampling 1002.79), linearised 1003.12
+direct CAMB, best A [0.0001 0.001 ]: chi2 = 1001.93 (finer 1001.59), linearised 1001.86; parameters {'ombh2': np.float64(0.0224), 'omch2': np.float64(0.1204), '100theta': np.float64(1.0408), 'tau': np.float64(0.0581), 'logA': np.float64(3.0553), 'ns': np.float64(0.9611), 'Acal': np.float64(1.0005)}
+direct CAMB, best B [398.107171   0.85    ]: chi2 = 999.59 (finer 999.22), linearised 999.51; parameters {'ombh2': np.float64(0.0223), 'omch2': np.float64(0.1204), '100theta': np.float64(1.0408), 'tau': np.float64(0.0585), 'logA': np.float64(3.0538), 'ns': np.float64(0.9632), 'Acal': np.float64(1.0005)}
+secondary, TT only + tau prior A (Colin-Valentini): chi2(LCDM) = 227.89, best 0.0001, 0.001, delta chi2 = 1.50, p = 0.4170 (4000 sims; null median 1.19, 95% 5.60)   [2161 s]
+secondary, TT only + tau prior B (jump): chi2(LCDM) = 227.89, best 355, 0.85, delta chi2 = 3.78, p = 0.1955 (4000 sims; null median 1.54, 95% 6.88)   [2900 s]
+Bayes factor jump / LCDM, prior 1 < ln(1/k_c) < 18, 0 < alpha < 1: between 0.72 and 0.80; largest alpha-averaged value 1.54 at 1/k_c = 3548 Mpc
+[note: with the correct prior of arXiv:1901.08885, -1 < ln(1/k_c) < 18, the last line becomes: between 0.64 and 0.82]

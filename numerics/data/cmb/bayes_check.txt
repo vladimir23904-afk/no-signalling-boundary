@@ -1,0 +1,3 @@
+direct sampling: between 0.649 and 0.823; largest alpha-averaged 1.52 at 398 Mpc; best point ratio 7.51
+Laplace: between 0.649 and 0.823; largest alpha-averaged 1.52 at 398 Mpc; best point ratio 7.49
+grid points with ln B > -5 (the others do not contribute): 264, largest |difference of ln B| there 0.072, smallest effective sample size 2310 of 4000

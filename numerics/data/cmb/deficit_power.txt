@@ -1,0 +1,12 @@
+LCDM step 0: chi2 = 1003.12  shift/step = [-0.03 -0.03 -0.15 -0.13 -0.15 -0.05]
+LCDM step 1: chi2 = 1003.12  shift/step = [ 0.   -0.    0.    0.03  0.03  0.  ]
+LCDM step 2: chi2 = 1003.12  shift/step = [ 0. -0.  0.  0.  0.  0.]
+LCDM best fit: {'ombh2': np.float64(0.02236), 'omch2': np.float64(0.12016), '100theta': np.float64(1.04086), 'tau': np.float64(0.0539), 'logA': np.float64(3.0438), 'ns': np.float64(0.96473), 'Acal': np.float64(1.00059)} chi2 = 1003.12  H0 = 67.25
+   plik_lite 584.2 / 613, low TT 23.46, low EE 396.11
+   the same from Cobaya: 584.2, 23.46, 396.02
+   simulated low-l power / LCDM, mean at l = 2, 5, 10, 29: [1.089 1.014 1.028 1.019] (should be near 1)
+none (LCDM)                  test A: median delta chi2   1.3, median p 0.4583, share with p<0.0125: 0.01 | test B: median delta chi2   1.2, median p 0.4724, share with p<0.0125: 0.01 
+jump 400 Mpc, alpha 0.8      test A: median delta chi2   3.6, median p 0.1325, share with p<0.0125: 0.21 | test B: median delta chi2   7.0, median p 0.0291, share with p<0.0125: 0.35 (np.float64(398.1071705534973), np.float64(0.8))
+jump 400 Mpc, alpha 0.6      test A: median delta chi2  16.3, median p 0.0003, share with p<0.0125: 0.94 | test B: median delta chi2  24.8, median p 0.0000, share with p<0.0125: 0.99 (np.float64(398.1071705534973), np.float64(0.6000000000000001))
+deficit k0=1e-3, xi0=0.2     test A: median delta chi2  42.0, median p 0.0000, share with p<0.0125: 1.00 | test B: median delta chi2  31.6, median p 0.0000, share with p<0.0125: 1.00 (np.float64(0.001), np.float64(0.2))
+deficit k0=2.5e-4, xi0=0     test A: median delta chi2   6.7, median p 0.0262, share with p<0.0125: 0.38 | test B: median delta chi2   7.7, median p 0.0229, share with p<0.0125: 0.38 (np.float64(0.0002511886431509582), np.float64(0.001))
