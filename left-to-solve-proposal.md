@@ -46,3 +46,11 @@ $\ell_1$-valued maps on quantum states, but our literature search was not exhaus
 - M. Laczkovich, The local stability of convexity, affinity and of the Jensen equation, Aequationes Math. 58 (1999) 135–142
 - C. Simon, V. Bužek, N. Gisin, Phys. Rev. Lett. 87, 170405 (2001) (no-signalling and linearity)
 - https://github.com/vladimir23904-afk/no-signalling-boundary (Lean proofs of the lower bound and of the two-outcome case)
+
+## Note added on 2026-12-17, after submission
+
+This section is not part of the submitted text. Up to constant factors, $C(n)$ is the constant $K^{(1)}[X,\ell_1^{m}]$ for 1-linear maps, where $X$ is the space of
+Hermitian matrices with the trace norm (F. Cabello Sánchez, J. M. F. Castillo, *Homological Methods in Banach Space Theory*, Cambridge University Press, 2023, Sections 3.8 and
+5.2). That $C(n)$ is unbounded follows from Propositions 5.2.18, 5.2.20 and 5.2.22 and Lemma 5.2.15 there, since $\ell_2^n$ is complemented in $X$ uniformly in $n$ (our deduction). We found no
+growth rate in the book, but did not read all of it. A simpler question of the same kind: how fast does $K^{(1)}[\ell_2^n,\ell_1^m]$ grow? Power growth there would give power
+growth of $C(n)$.

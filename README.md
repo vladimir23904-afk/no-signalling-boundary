@@ -45,7 +45,10 @@ A targeted literature search was made, not an exhaustive one.
 - Result 2 is close to Wigner's theorem without bijectivity (Bargmann; Gehér, [1407.0527](https://arxiv.org/abs/1407.0527)). Wilson and Ormrod
   ([2305.20063](https://arxiv.org/abs/2305.20063)) derive linearity from a stronger locality requirement in finite dimension.
 - Result 3: the mechanism, a logarithmic nonlinearity that looks almost linear in high dimension, is known from Kalton–Peck maps and from
-  Cuesta–Wolf, Theorem 3. The version for outcome probabilities and signals may be new.
+  Cuesta–Wolf, Theorem 3. That no dimension-free bound exists is essentially known too: up to a constant factor the ratio is the constant K⁽¹⁾[X, ℓ₁ᵐ] for
+  1-linear maps, X being the Hermitian matrices with the trace norm, and its unboundedness follows from Cabello Sánchez and Castillo, *Homological Methods in
+  Banach Space Theory* (Cambridge, 2023), Propositions 5.2.18, 5.2.20 and 5.2.22 with Lemma 5.2.15 (our deduction, not checked in Lean). What may be new is the explicit
+  device, the bound ln(n)/32, and the version for outcome probabilities and signals. We found no growth rate there, but did not read the whole book.
 - Result 4: Valentini ([quant-ph/0106098](https://arxiv.org/abs/quant-ph/0106098)) proved the qualitative theorem. The underlying bound on the weight of nonlocal dependence,
   (S−2)/2 (`sum_flip_ge`), is the number found by Pironio ([quant-ph/0304176](https://arxiv.org/abs/quant-ph/0304176)) for communication; see also Hall
   ([1006.3680](https://arxiv.org/abs/1006.3680)). The curve and the threshold may be new.
